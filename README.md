@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-HI ,<br>I'm Abdelhamid Merghad, a Computer Science graduate from Morocco and currently pursuing a Master's in Data Science.<br><br>I'm interested in Data Science, Machine Learning, Data Engineering, Distributed Systems, Software Architecture, and Artificial Intelligence. I enjoy building scalable, data-driven applications and continuously learning new technologies across the modern software and AI ecosystem.<br><br>Tech Stack: Python • JavaScript • Java • FastAPI • Node.js • React • PyTorch • Scikit-learn • SQL • Docker • Git<br><br>📫 Open to research collaborations, open-source contributions, and opportunities to work on impactful data and AI projects.
+HI ,<br>I'm Abdelhamid , a Computer Science graduate from Morocco and currently pursuing a Master's in Data Science.<br><br>I'm interested in Data Science, Machine Learning, Data Engineering, Distributed Systems, Software Architecture, and Artificial Intelligence. I enjoy building scalable, data-driven applications and continuously learning new technologies across the modern software and AI ecosystem.<br><br>Tech Stack: Python • JavaScript • Java • FastAPI • Node.js • React • PyTorch • Scikit-learn • SQL • Docker • Git<br><br>📫 Open to research collaborations, open-source contributions, and opportunities to work on impactful data and AI projects.
 
 
 ## 🌐 Socials:
